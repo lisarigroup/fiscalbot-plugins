@@ -1,0 +1,17 @@
+{
+  "name": "fiscalbot",
+  "owner": {
+    "name": "Mediaverse Technology S.r.l. ICC",
+    "email": "support@fiscal.bot"
+  },
+  "metadata": {
+    "description": "Plugin di FiscalBot per Claude."
+  },
+  "plugins": [
+    {
+      "name": "fiscalbot-gap-scan",
+      "source": "./",
+      "description": "Gap Scan anonimo di FiscalBot: sette risposte chiuse, voci da verificare con il commercialista e scelte da valutare entro il 31 dicembre, ognuna con la fonte di legge. Nessun dato personale."
+    }
+  ]
+}
