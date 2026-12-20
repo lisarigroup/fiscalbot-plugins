@@ -1,5 +1,6 @@
 {
   "name": "fiscalbot-gap-scan",
+  "displayName": "FiscalBot",
   "version": "1.0.0",
   "description": "Gap Scan anonimo di FiscalBot: sette risposte chiuse, voci da verificare con il commercialista e scelte da valutare entro il 31 dicembre, ognuna con la fonte di legge. Nessun dato personale.",
   "author": {
@@ -15,5 +16,8 @@
     "730",
     "detrazioni",
     "commercialista"
-  ]
+  ],
+  "privacyPolicyUrl": "https://fiscal.bot/plugin/privacy",
+  "termsOfServiceUrl": "https://fiscal.bot/plugin/termini",
+  "supportUrl": "https://fiscal.bot/contatti"
 }
