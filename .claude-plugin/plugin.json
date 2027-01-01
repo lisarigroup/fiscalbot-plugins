@@ -1,7 +1,7 @@
 {
   "name": "fiscalbot-gap-scan",
   "displayName": "FiscalBot",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Gap Scan anonimo di FiscalBot: sette risposte chiuse, voci da verificare con il commercialista e scelte da valutare entro il 31 dicembre, ognuna con la fonte di legge. Nessun dato personale.",
   "author": {
     "name": "Mediaverse Technology S.r.l. ICC",
