@@ -17,21 +17,12 @@ Non è consulenza fiscale. Il plugin non calcola imposte o rimborsi e non compil
 
 ## Che cosa contiene e che cosa invia
 
-- `skills/gap-scan/SKILL.md`: le istruzioni per Claude (quali domande fare, come mostrare il risultato,
-  cosa non fare).
-- `.mcp.json`: un solo connettore MCP remoto, `https://mcp.fiscal.bot/mcp`, senza autenticazione.
+- Le istruzioni per Claude: quali domande fare, come mostrare il risultato, cosa non fare.
+- Un solo connettore, il server pubblico di FiscalBot (https://mcp.fiscal.bot/mcp), senza accesso con account.
 
 Al server arrivano **solo le sette risposte chiuse**, scelte da elenchi fissi. Il server rifiuta qualsiasi
 altro campo: niente nomi, codici fiscali, indirizzi, date, importi, dati sanitari o documenti.
-Le risposte non vengono salvate né scritte nei log. Il plugin non legge file, non esegue comandi e non
-contatta altri indirizzi.
-
-## Installazione in Claude Code
-
-```
-/plugin marketplace add lisarigroup/fiscalbot-plugins
-/plugin install fiscalbot-gap-scan@fiscalbot
-```
+Le risposte non vengono salvate né scritte nei log. Il plugin non legge file e non contatta altri indirizzi.
 
 ## Privacy, termini e supporto
 
