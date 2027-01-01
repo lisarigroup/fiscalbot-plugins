@@ -2,7 +2,7 @@
   "mcpServers": {
     "fiscalbot-gap-scan": {
       "type": "http",
-      "url": "${FISCALBOT_GAP_SCAN_URL:-https://mcp.fiscal.bot/mcp}"
+      "url": "https://mcp.fiscal.bot/mcp"
     }
   }
 }
